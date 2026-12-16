@@ -27,7 +27,7 @@ In x86-64, general-purpose registers like `RAX`, `RBX`, `RCX`, and `RDX` are 64 
 
 ### Register Screenshots from SASM
 *(Add your SASM register inspection screenshots in `docs/screenshots/`)*
-* ![Registers Before and After Modification](docs/screenshots/registers_experiment.png)
+* ![Registers Before and After Modification](docs/screenshots/registers_experiment.jpeg)
 
 ---
 
@@ -44,7 +44,7 @@ In x86-64, general-purpose registers like `RAX`, `RBX`, `RCX`, and `RDX` are 64 
 
 ### Memory Access Screenshots from SASM
 *(Add your SASM memory inspection screenshots in `docs/screenshots/`)*
-* ![Memory Array and Results](docs/screenshots/memory_addressing.png)
+* ![Memory Array and Results](docs/screenshots/memory_addressing.jpeg)
 
 ---
 
@@ -65,7 +65,7 @@ In x86-64, general-purpose registers like `RAX`, `RBX`, `RCX`, and `RDX` are 64 
 
 ### RFLAGS Screenshots from SASM
 *(Add your SASM flag inspection screenshots in `docs/screenshots/`)*
-* ![Processor Flags in SASM](docs/screenshots/flags_verification.png)
+* ![Processor Flags in SASM](docs/screenshots/flags_verification.jpeg)
 
 ---
 
@@ -88,7 +88,7 @@ Operands in 8-bit binary:
 
 ### Bitwise Screenshots from SASM
 *(Add your SASM bitwise screenshots in `docs/screenshots/`)*
-* ![Bitwise Results in SASM](docs/screenshots/bitwise_verification.png)
+* ![Bitwise Results in SASM](docs/screenshots/bitwise_verification.jpeg)
 
 ---
 
