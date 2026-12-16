@@ -44,6 +44,7 @@ section .text
     global main
 
 main:
+    mov rbp, rsp; for correct debugging
     ; ==========================================================
     ; 1A. General-Purpose Registers & Register Size Relationships
     ; ==========================================================
