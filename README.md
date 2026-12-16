@@ -26,7 +26,6 @@ In x86-64, general-purpose registers like `RAX`, `RBX`, `RCX`, and `RDX` are 64 
 * **Segment registers (`CS`, `DS`, `SS`, `ES`):** In modern 64-bit mode, flat memory model is used, so `CS` (code segment), `DS` (data segment), `SS` (stack segment), and `ES` (extra segment) are mostly fixed by the OS/runtime and should not be manually modified in user code[cite: 19].
 
 ### Register Screenshots from SASM
-*(Add your SASM register inspection screenshots in `docs/screenshots/`)*
 * ![Registers Before and After Modification](docs/screenshots/registers_experiment.jpeg)
 
 ---
@@ -43,7 +42,6 @@ In x86-64, general-purpose registers like `RAX`, `RBX`, `RCX`, and `RDX` are 64 
   * **Displacement / indexed (`[numbers + 8]`, `[numbers + rcx*8 + 0]`, `[numbers + r8*8]`):** uses a fixed byte displacement or scaled index to reach `numbers[1] = 20`, `numbers[2] = 30`, and `numbers[4] = 50`[cite: 21].
 
 ### Memory Access Screenshots from SASM
-*(Add your SASM memory inspection screenshots in `docs/screenshots/`)*
 * ![Memory Array and Results](docs/screenshots/memory_addressing.jpeg)
 
 ---
@@ -64,7 +62,6 @@ In x86-64, general-purpose registers like `RAX`, `RBX`, `RCX`, and `RDX` are 64 
 * **Signed overflow vs. unsigned carry:** `CF` tracks unsigned borrow/carry across the boundary, while `OF` checks whether the signed result wrapped into the wrong sign (for example, adding `1` to `+127` in 8-bit signed math gives `-128` / `0x80`, setting `OF = 1` and `SF = 1`)[cite: 22]. Using breakpoints right after each arithmetic instruction is important because later instructions (like `SUB` or `ADD`) overwrite flags[cite: 22, 25].
 
 ### RFLAGS Screenshots from SASM
-*(Add your SASM flag inspection screenshots in `docs/screenshots/`)*
 * ![Processor Flags in SASM](docs/screenshots/flags_verification.jpeg)
 
 ---
@@ -87,7 +84,6 @@ Operands in 8-bit binary:
 * `NOT` flips every bit (`0` <-> `1`) and does not modify processor flags[cite: 23, 24].
 
 ### Bitwise Screenshots from SASM
-*(Add your SASM bitwise screenshots in `docs/screenshots/`)*
 * ![Bitwise Results in SASM](docs/screenshots/bitwise_verification.jpeg)
 
 ---
